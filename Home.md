@@ -4,7 +4,7 @@
 <br>**Location:** History Building (Old Horticulture), Michigan State University
 <br>**Time:** 9:00am - 4:30pm
 
-Etherpad: 
+Etherpad: https://datacarpentry.etherpad.mozilla.org/60
 
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
@@ -65,7 +65,7 @@ Instructors and helpers will be available starting at **8:30am** both days to he
 It's important for the instructors to know who the audience is for each workshop. To give us information about 
 the participants for the workshop, please fill out a brief pre-workshop survey before the workshop.
 
-[Pre-workshop survey]( )
+[Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_0TFu7FTlG0DoM7P)
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
@@ -84,6 +84,5 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [Command line lesson]()
 - Capstone lesson
     - []()
-
 
 
