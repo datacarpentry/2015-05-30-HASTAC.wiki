@@ -31,7 +31,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 ### <a name="team"></a>Planning team
 **Organizer:** Sean Pue (Michigan State)
-<br>**Instructors:** Cameron Macdonnell, Sean Pue, Tracy Teal
+<br>**Instructors:** Cameron Macdonell, Sean Pue, Tracy Teal
 <br>**Helpers:** 
 
 ### <a name="about"></a>About
