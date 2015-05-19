@@ -58,7 +58,7 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 
 Instructors and helpers will be available starting at **8:30am** both days to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software installed. 
 
-[Setup Instructions](http://datacarpentry.github.io/2015-05-03-NDIC/install.html)
+[Setup Instructions](http://datacarpentry.github.io/2015-05-30-HASTAC/install.html)
 
 ### <a name="surveys"></a>Workshop surveys
 
