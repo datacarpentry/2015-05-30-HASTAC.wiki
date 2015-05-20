@@ -54,7 +54,10 @@ Any other logistics information - lunch, internet, etc will be included here.
 ## <a name="schedule"></a>Schedule
 
 ### Day 1
+<table>
+<tr><td>9:00-9:15</td><td>Welcome and Introduction</td></tr>
 
+</table>
 
 ### <a name="before">Before the Workshop
 
