@@ -1,7 +1,7 @@
 ## Data Carpentry Workshop
 ### 2015 HASTAC Conference at MSU
 **May 30-31th, 2015**
-<br>**Location:** History Building (Old Horticulture), Michigan State University
+<br>**Location:** 112 Old Horticulture, Michigan State University
 <br>**Time:** 9:00am - 4:30pm
 
 Etherpad: https://datacarpentry.etherpad.mozilla.org/60
