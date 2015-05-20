@@ -79,7 +79,7 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 <tr><td>9:00</td><td>Welcome and Introduction</td></tr>
 <tr><td>9:15</td><td>Data organization in spreadsheets</td></tr>
 <tr><td>10:30</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
+<tr><td>10:45</td><td>[OpenRefine for data cleaning](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)</td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>Getting started with R</td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
