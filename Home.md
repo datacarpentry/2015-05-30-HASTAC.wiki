@@ -90,9 +90,9 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 ### Day 2
 <table>
 <tr><td>9:00-9:15</td><td>Introducing Day 2</td></tr>
-<tr><td>9:15</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/04-analysing-dtm.Rmd>Data analysis and visualization in R</a></td></tr>
+<tr><td>9:15</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/04-analysing-dtm.Rmd>Data analysis in R</a></td></tr>
 <tr><td>10:30</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/04-analysing-dtm.Rmd>Data analysis and visualization in R</a></td></tr>
+<tr><td>10:45</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/05-visualising-dtm.Rmd>Visualization in R</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>Introduction to the command line</td></tr>
 <tr><td>2:30  </td><td>Coffee</td></tr>
