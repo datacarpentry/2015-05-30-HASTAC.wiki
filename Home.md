@@ -100,4 +100,4 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 <tr><td>4:30</td><td>Wrap up</td></tr>
 </table>
 
-### Additional Workshop Materials
+**Additional Workshop Materials**
