@@ -81,18 +81,18 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 <tr><td>10:30</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td><a href=http://programminghistorian.org/lessons/cleaning-data-with-openrefine>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>Getting started with R</td></tr>
+<tr><td>1:00</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/00-introducing-RStudio.Rmd>Getting started with RStudio and R</a></td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
-<tr><td>2:45</td><td>Text mining in R</td></tr>
+<tr><td>2:45</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/03-preparing-dtm.Rmd>Text mining in R</a></td></tr>
 <tr><td>4:30</td><td>Wrap up</td></tr>
 </table>
 
 ### Day 2
 <table>
 <tr><td>9:00-9:15</td><td>Introducing Day 2</td></tr>
-<tr><td>9:15</td><td>More Text mining in R</td></tr>
+<tr><td>9:15</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/04-analysing-dtm.Rmd>Data analysis and visualization in R</a></td></tr>
 <tr><td>10:30</td><td>Coffee</td></tr>
-<tr><td>10:45</td><td>Data analysis and visualization in R</td></tr>
+<tr><td>10:45</td><td><a href=https://github.com/datacarpentry/textmining-socialsci/blob/gh-pages/04-analysing-dtm.Rmd>Data analysis and visualization in R</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
 <tr><td>1:00</td><td>Introduction to the command line</td></tr>
 <tr><td>2:30  </td><td>Coffee</td></tr>
