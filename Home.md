@@ -21,9 +21,11 @@ Data Carpentry's aim is to teach researchers basic concepts, skills, and tools f
 
 ### Schedule:
 #### Day 1 
-| 9:00 - 9:15 | Welcome and introduction |  
-| 9:15 - 10:30 | Data organization in spreadsheets |
-
+{| class="wikitable"
+|- 
+| 9:00 - 9:15, Welcome and introduction  
+| 9:15 - 10:30, Data organization in spreadsheets 
+|}
 
 morning: Data organization in spreadsheets and data cleaning with OpenRefine
 * Day 1 afternoon: Text mining in R
@@ -89,5 +91,4 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [Command line lesson]()
 - Capstone lesson
     - []()
-
 
