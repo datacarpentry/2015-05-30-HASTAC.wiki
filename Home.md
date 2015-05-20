@@ -51,14 +51,6 @@ registration is now closed.
 
 Any other logistics information - lunch, internet, etc will be included here. 
 
-## <a name="schedule"></a>Schedule
-
-### Day 1
-<table>
-<tr><td>9:00-9:15</td><td>Welcome and Introduction</td></tr>
-
-</table>
-
 ### <a name="before">Before the Workshop
 
 ### <a name="setup"></a>Setup and Software Installation
@@ -78,7 +70,33 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
-## <a name="materials"></a>Workshop Materials 
+## <a name="materials"></a><a name="schedule"></a>Schedule and Workshop Materials
+
+### Day 1
+<table>
+<tr><td>9:00</td><td>Welcome and Introduction</td></tr>
+<tr><td>9:15</td><td>Data organization in spreadsheets</td></tr>
+<tr><td>10:30</td><td>Coffee</td></tr>
+<tr><td>10:45</td><td>OpenRefine for data cleaning</td></tr>
+<tr><td>12:00</td><td>Lunch</td></tr>
+<tr><td>1:00</td><td>Getting started with R</td></tr>
+<tr><td>2:30</td><td>Coffee</td></tr>
+<tr><td>2:45</td><td>Text mining in R</td></tr>
+<tr><td>4:30</td><td>Wrap up</td></tr>
+</table>
+
+### Day 2
+<table>
+<tr><td>9:00-9:15</td><td>Introducing Day 2</td></tr>
+<tr><td>9:15</td><td>More Text mining in R</td></tr>
+<tr><td>10:30</td><td>Coffee</td></tr>
+<tr><td>10:45</td><td>Data analysis and visualization in R</td></tr>
+<tr><td>12:00</td><td>Lunch</td></tr>
+<tr><td>1:00</td><td>Introduction to the command line</td></tr>
+<tr><td>2:30  </td><td>Coffee</td></tr>
+<tr><td>2:45</td><td>Command line for automation</td></tr>
+<tr><td>4:30</td><td>Wrap up</td></tr>
+</table>
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
@@ -93,4 +111,3 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [Command line lesson]()
 - Capstone lesson
     - []()
-
