@@ -72,6 +72,8 @@ You will also receive a post-workshop survey after the workshop so you can provi
 
 ## <a name="materials"></a><a name="schedule"></a>Schedule and Workshop Materials
 
+Workshop materials will continue to be updated, and lessons used in the class will be available here.
+
 ### Day 1
 <table>
 <tr><td>9:00</td><td>Welcome and Introduction</td></tr>
@@ -98,16 +100,4 @@ You will also receive a post-workshop survey after the workshop so you can provi
 <tr><td>4:30</td><td>Wrap up</td></tr>
 </table>
 
-Workshop materials will continue to be updated, and lessons used in the class will be available here.
-
-- Data organization in spreadsheets
-    - [Data organization in spreadsheets lessons]()
-- OpenRefine for data cleaning
-    - [OpenRefine lessons]()
-- R lessons
-    - [R lessons]()
-    - [R ggplot lesson]()
-- SQL
-    - [Command line lesson]()
-- Capstone lesson
-    - []()
+### Additional Workshop Materials
