@@ -10,6 +10,7 @@ Etherpad: https://datacarpentry.etherpad.mozilla.org/60
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
    1.3 [Logistics](#logistics) <br>
+   1.4 [Schedule](#schedule) <br>
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
     2.2 [Workshop Survey](#surveys) <br>
@@ -20,7 +21,7 @@ Etherpad: https://datacarpentry.etherpad.mozilla.org/60
 Data Carpentry's aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain.
 
 Curriculum includes: [more detailed schedule](#schedule)
-* Day 1 morning: Data organization in spreadsheets and data cleaning with OpenRefine
+* Day 1 morning: Data organization in spreadsheets & data cleaning with OpenRefine
 * Day 1 afternoon: Text mining in R
 * Day 2 morning: Data analysis and visualization in R
 * Day 2 afternoon: The command line for automation
