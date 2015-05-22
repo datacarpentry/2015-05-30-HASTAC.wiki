@@ -6,6 +6,7 @@
 
 Etherpad: https://datacarpentry.etherpad.mozilla.org/60
 
+
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
@@ -14,6 +15,7 @@ Etherpad: https://datacarpentry.etherpad.mozilla.org/60
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
     2.2 [Workshop Survey](#surveys) <br>
+    2.3 [Help Desk at HASTAC](#helpdesk) <br>
 3. [Workshop materials](#materials)
 
 ## <a name="general"></a>General Information 
@@ -69,6 +71,9 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 [Pre-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_0TFu7FTlG0DoM7P)
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
+
+### <a name="helpdesk"></a>Help Desk at HASTAC
+There will be a help desk during to assist with software installation. It will be the exhibitors desks in the Big Ten Room of the Kellogg Center at MSU during the Friday Lunch break of the HASTAC conference.
 
 ## <a name="materials"></a><a name="schedule"></a>Schedule and Workshop Materials
 
