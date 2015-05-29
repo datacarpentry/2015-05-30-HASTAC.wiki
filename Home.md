@@ -82,7 +82,7 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 ### Day 1
 <table>
 <tr><td>9:00</td><td>Welcome and Introduction</td></tr>
-<tr><td>9:15</td><td>Data organization in spreadsheets</td></tr>
+<tr><td>9:15</td><td><a href=http://datacarpentry.github.io/2015-05-30-HASTAC/spreadsheet-dh/>Data organization in spreadsheets</a></td></tr>
 <tr><td>10:30</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td><a href=http://programminghistorian.org/lessons/cleaning-data-with-openrefine>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
