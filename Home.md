@@ -86,7 +86,7 @@ Workshop materials will continue to be updated, and lessons used in the class wi
 <tr><td>10:30</td><td>Coffee</td></tr>
 <tr><td>10:45</td><td><a href=http://programminghistorian.org/lessons/cleaning-data-with-openrefine>OpenRefine for data cleaning</a></td></tr>
 <tr><td>12:00</td><td>Lunch</td></tr>
-<tr><td>1:00</td><td>Introduction to the command line</td></tr>
+<tr><td>1:00</td><td><a href="http://datacarpentry.github.io/2015-05-30-HASTAC/shell-intro/">Introduction to the command line<a></td></tr>
 <tr><td>2:30</td><td>Coffee</td></tr>
 <tr><td>2:45</td><td><a href="http://datacarpentry.github.io/2015-05-30-HASTAC/shell-libcatalogue/report-data.html">Command line for automation</a></td></tr>
 <tr><td>4:00</td><td>Wrap up</td></tr>
