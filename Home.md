@@ -24,9 +24,9 @@ Data Carpentry's aim is to teach researchers basic concepts, skills, and tools f
 
 Curriculum includes: [more detailed schedule](#schedule)
 * Day 1 morning: Data organization in spreadsheets & data cleaning with OpenRefine
-* Day 1 afternoon: Text mining in R
-* Day 2 morning: Data analysis and visualization in R
-* Day 2 afternoon: The command line for automation
+* Day 1 afternoon: The command line for automation
+* Day 2 morning: Text mining in R
+* Day 2 afternoon: Data analysis and visualization in R
 
 The concepts, skills, and tools we teach are domain-independent, but example problem cases and datasets will be taken from organismal and evolutionary biology, biodiversity science, ecology, and environmental science.
 
