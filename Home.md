@@ -2,7 +2,7 @@
 ### 2015 HASTAC Conference at MSU
 **May 30-31th, 2015**
 <br>**Location:** 112 Old Horticulture, Michigan State University
-<br>**Time:** 9:00am - 5:00pm
+<br>**Time:** 9:00am - 4:00pm
 
 Etherpad: https://datacarpentry.etherpad.mozilla.org/60
 
